@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Arcade X
+Description=Arcade X boot screen
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/arcadex
+ScriptFile=/usr/share/plymouth/themes/arcadex/arcadex.script
